@@ -32,7 +32,7 @@ class DetectionTests(unittest.TestCase):
     """Checks the patterns with Python's re module. This is not the Wazuh engine."""
 
     def test_deployed_patterns(self):
-        rules = patterns("deployed")
+        rules = patterns("historical")
         self.assertEqual(set(rules), {"100200", "100201"})
         self.assertTrue(rules["100200"].search("x; get-ciminstance Win32_OperatingSystem | y"))
         self.assertTrue(rules["100201"].search("Get-CimInstance -ClassName Win32_Process"))
@@ -54,7 +54,7 @@ class DetectionTests(unittest.TestCase):
         self.assertFalse(rules["100210"].search("powershell.exe -ExecutionPolicy Bypass"))
 
     def test_rule_ids_are_in_the_custom_range(self):
-        for folder in ("deployed", "proposed"):
+        for folder in ("historical", "proposed"):
             self.assertTrue(all(100000 <= int(rule) <= 120000 for rule in patterns(folder)))
 
 

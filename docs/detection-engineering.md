@@ -56,7 +56,7 @@ The reverse also happens. The level 0 rules 91807 (`Get-ItemProperty`) and 91812
 
 Its list has `-e`, `-ec`, `-en`, `-enco`, `-encode` and `-encodedcommand`, but not `-enc`, `-encod`, `-encoded` or the `/` prefix. Those raise only 92027 at level 4. If the parent is not PowerShell, for example `explorer.exe`, neither rule applies. Proposed rule 100210 closes the first gap, not the second.
 
-## Proposed v2
+## Proposed v2 (offline-validated only)
 
 - **Level 3**, so every built-in sibling of level 3 and above is tried first.
 - **Two pairs of rules.** 100200 and 100201 attach to 91802. 100202 and 100203 attach below the level 0 rules 91807 and 91812, after their built-in children, to cover the scripts that stop there.
@@ -68,7 +68,21 @@ Its list has `-e`, `-ec`, `-en`, `-enco`, `-encode` and `-encodedcommand`, but n
 | Of these, with lower severity | 14 | 0 |
 | New alerts on the 744 otherwise silent scripts | 231 | 744 |
 
-The scripts are random combinations of rule keywords. The counts show that the conflict exists and is fixed, not how often it happens in practice.
+### How the audit worked
+
+1. Load the 4.14.11 stock rules alone, with v1, and with the proposed rules.
+2. Replay the 13 live alerts. All 13 agree with the live result, which supports using the program for the rest.
+3. Combine a CIM query with text that triggers each built-in rule under 91802, one at a time.
+4. Generate 6,000 scripts with a fixed seed (20261224). Each joins one CIM or WMI query and one to five random fragments with `;`, `|` or a line break.
+5. Compare each script's result with the stock result. "Replaced" means that the stock rules raise an alert and the added rules change its rule or level.
+
+### Limits of the audit
+
+- The fragments are keywords, not real scripts. The counts show that the conflict exists and that v2 avoids it in these cases, not how often it happens in practice.
+- Zero replacements in 6,000 scripts is a test result, not a proof for every script.
+- Decoding is simulated from the source code. Decoders, lists, other custom rules and the running manager are not covered.
+- Rule 100210 replaces 92027 on purpose, to raise its level. The 6,000 scripts are Script Block events, so they do not test it; it was checked with 17 synthetic command lines.
+- The test program is not published, so readers can check the results file but not rerun it from here.
 
 ## Severity and alert volume
 

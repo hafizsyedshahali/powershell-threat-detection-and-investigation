@@ -4,6 +4,7 @@
 - Authorized, harmless simulations only. No malicious compromise was confirmed or simulated.
 - One endpoint, one account, one evening. The selected records are 20 events, not all activity.
 - The baseline includes earlier lab work. No production false-positive rate exists.
+- **The baseline figure of 2,507 Sysmon process creations is unverified.** It was noted during the lab, but the export holds only the 31 PowerShell ones.
 
 **Delivery**
 - Raw event archiving was disabled, so delivery of the seven events without alerts is unverified.

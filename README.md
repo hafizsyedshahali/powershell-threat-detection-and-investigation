@@ -47,6 +47,8 @@ More diagrams are in [architecture](docs/architecture.md).
 
 ## Main finding: a new rule can hide an old one
 
+> **Do not deploy the v1 rules.** They are kept as [historical evidence](detections/wazuh/README.md). The v2 rules and rule 100210 are offline-validated only.
+
 Wazuh reports one rule per event. Sibling rules are tried from the highest level down (level 0 goes first), and the first match wins. The deployed rules have level 4, so they are tried before built-in siblings of level 3, including the parent of a level 12 rule.
 
 | One script that contains | Built-in rules only | With deployed v1 | With proposed v2 |
@@ -54,7 +56,7 @@ Wazuh reports one rule per event. Sibling rules are tried from the highest level
 | CIM query | no alert | 100200, level 4 | 100200, level 3 |
 | CIM query and a new `Run` key autostart | **91844, level 12** | **100200, level 4** | **91844, level 12** |
 
-The live tests passed because no test script combined the two. These results come from Wazuh's rule engine code, run offline. **The proposed rules have not been live validated.** Details are in [detection engineering](docs/detection-engineering.md).
+The live tests passed because no test script combined the two. These results come from Wazuh's rule engine code, run offline. Method, numbers and limits are in [detection engineering](docs/detection-engineering.md).
 
 The audit also found that built-in rule 92057 misses `-enc`, the common short form of `-EncodedCommand`. A [proposed rule](detections/wazuh/README.md) covers it.
 
@@ -91,7 +93,7 @@ python -m unittest discover -s tests -t .
 
 | Path | Content |
 |---|---|
-| [`detections/wazuh/`](detections/wazuh/README.md) | Rules as deployed, and proposed improvements |
+| [`detections/wazuh/`](detections/wazuh/README.md) | Historical rules (do not deploy) and proposed improvements |
 | `src/psinvestigator/` | Investigation package |
 | `config/` | Validation manifest: inputs, scenarios and checks |
 | [`evidence/`](evidence/README.md) | Sanitized evidence, provenance and hashes |

@@ -15,7 +15,7 @@ The PowerShell export covers 24 December 2026, 01:29 to 19:42 local time (UTC+05
 | PowerShell events | 351 |
 | Script Block events (4104), all in one part | 256 |
 | PowerShell process creations | 31, of which 27 started by the Wazuh agent |
-| All Sysmon process creations | 2,507, noted during the lab and not verifiable from the export |
+| All Sysmon process creations | 2,507, **unverified**: noted during the lab, not in the export |
 
 It contains earlier lab work, so it is not a clean or production baseline. The rows are [withheld](../evidence/README.md).
 
