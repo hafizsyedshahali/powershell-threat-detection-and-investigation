@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "investigation_id": "SOC-P03-001",
+  "environment": "Controlled home lab, one Windows 11 endpoint",
+  "disposition": "Authorized benign simulation",
+  "windows_utc_offset": "+05:00",
+  "datasets": [
+    {
+      "name": "initial",
+      "alerts": "wazuh/initial-wazuh-alerts.json",
+      "windows": ["windows/simulation-processes.csv", "windows/simulation-scriptblocks.csv"]
+    },
+    {
+      "name": "validation",
+      "alerts": "wazuh/live-validation-alerts.json",
+      "windows": ["windows/validation-processes.csv", "windows/validation-scriptblocks.csv"]
+    }
+  ],
+  "scenarios": [
+    { "id": "S01", "marker": "SOC-P03-20261224-194726-S01", "activity": "Plain PowerShell child process" },
+    { "id": "S02", "marker": "SOC-P03-20261224-194726-S02", "activity": "Harmless encoded command" },
+    { "id": "S03", "marker": "SOC-P03-20261224-194726-S03", "activity": "CIM operating system discovery, before the custom rules" },
+    { "id": "S04", "marker": "SOC-P03-20261224-194726-S04", "activity": "PowerShell starts cmd.exe" },
+    { "id": "T01", "marker": "SOC-P03-VAL-20261224-200042-T01", "activity": "CIM operating system discovery" },
+    { "id": "T02", "marker": "SOC-P03-VAL-20261224-200042-T02", "activity": "CIM process discovery" },
+    { "id": "T03", "marker": "SOC-P03-VAL-20261224-200042-T03", "activity": "Get-Date control" },
+    { "id": "T04", "marker": "SOC-P03-VAL-20261224-200042-T04", "activity": "Harmless encoded command" },
+    { "id": "T05", "marker": "SOC-P03-VAL-20261224-200042-T05", "activity": "PowerShell starts cmd.exe" }
+  ],
+  "checks": [
+    { "id": "T01", "title": "Operating system discovery raises rule 100200", "type": "expect_alert", "dataset": "validation", "event_id": "4104", "record_id": "2409", "rule_id": "100200", "level": 4, "technique": "T1082" },
+    { "id": "T02", "title": "Process discovery raises rule 100201", "type": "expect_alert", "dataset": "validation", "event_id": "4104", "record_id": "2426", "rule_id": "100201", "level": 4, "technique": "T1057" },
+    { "id": "T03", "title": "Get-Date raises neither custom rule", "type": "expect_no_alert", "dataset": "validation", "event_id": "4104", "record_id": "2444", "rule_ids": ["100200", "100201"] },
+    { "id": "T04", "title": "Encoded command still raises rule 92057", "type": "expect_alert", "dataset": "validation", "event_id": "1", "record_id": "243467", "rule_id": "92057", "level": 12, "technique": "T1059.001" },
+    { "id": "T05", "title": "cmd.exe child still raises rule 92004", "type": "expect_alert", "dataset": "validation", "event_id": "1", "record_id": "243615", "rule_id": "92004", "level": 4, "technique": "T1059.003" },
+    { "id": "SCOPE", "title": "The custom rules raise no other alert", "type": "only_records", "dataset": "validation", "rule_ids": ["100200", "100201"], "record_ids": ["2409", "2426"] }
+  ]
+}

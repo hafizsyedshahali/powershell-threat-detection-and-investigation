@@ -1,0 +1,21 @@
+﻿"TimeCreated","Id","RecordId","Message"
+"12/24/2026 7:47:39 PM","4104","2392","Creating Scriptblock text (1 of 1):
+Write-Output 'SOC-P03-20261224-194726-S04'; cmd.exe /c echo SOC-P03-20261224-194726-S04-CHILD
+
+ScriptBlock ID: 6b47e8d4-79bf-4656-8252-8b93e54e4f00
+Path: "
+"12/24/2026 7:47:35 PM","4104","2375","Creating Scriptblock text (1 of 1):
+Write-Output 'SOC-P03-20261224-194726-S03'; Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version
+
+ScriptBlock ID: b41ff27b-a499-4e6f-bf39-af4f79d42493
+Path: "
+"12/24/2026 7:47:31 PM","4104","2370","Creating Scriptblock text (1 of 1):
+Write-Output 'SOC-P03-20261224-194726-S02'
+
+ScriptBlock ID: ce01fc34-a1b8-4283-b24b-f26d1a47756f
+Path: "
+"12/24/2026 7:47:27 PM","4104","2365","Creating Scriptblock text (1 of 1):
+Write-Output 'SOC-P03-20261224-194726-S01'
+
+ScriptBlock ID: f916401f-3bfa-42d4-bd57-a3d661b3cb92
+Path: "

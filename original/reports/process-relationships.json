@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "initial",
+    "parent_record": "242205",
+    "child_record": "242278",
+    "parent_image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+    "child_image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+    "parent_pid": "5860",
+    "child_pid": "8952",
+    "matched_guid": "{1ab00001-308a-6b2d-fa05-000000000e00}"
+  },
+  {
+    "dataset": "validation",
+    "parent_record": "243542",
+    "child_record": "243615",
+    "parent_image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+    "child_image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+    "parent_pid": "1860",
+    "child_pid": "11024",
+    "matched_guid": "{1ab00001-33aa-6b2d-0506-000000000e00}"
+  }
+]

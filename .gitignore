@@ -1,0 +1,26 @@
+# Raw or private laboratory data
+_original-evidence/
+_build/
+*.bak
+*.evtx
+archives.json*
+ossec.conf
+client.keys
+*.key
+*.pem
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.ruff_cache/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

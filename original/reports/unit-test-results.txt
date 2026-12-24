@@ -1,0 +1,26 @@
+test_all_validation_checks (test_investigation.InvestigationTests.test_all_validation_checks) ... ok
+test_case_insensitive_flag (test_investigation.InvestigationTests.test_case_insensitive_flag) ... ok
+test_decoded_command_count (test_investigation.InvestigationTests.test_decoded_command_count) ... ok
+test_decoded_validation_marker (test_investigation.InvestigationTests.test_decoded_validation_marker) ... ok
+test_empty_command (test_investigation.InvestigationTests.test_empty_command) ... ok
+test_empty_process_relationships (test_investigation.InvestigationTests.test_empty_process_relationships) ... ok
+test_initial_process_relationship (test_investigation.InvestigationTests.test_initial_process_relationship) ... ok
+test_invalid_base64 (test_investigation.InvestigationTests.test_invalid_base64) ... ok
+test_invalid_utf16 (test_investigation.InvestigationTests.test_invalid_utf16) ... ok
+test_malformed_alert (test_investigation.InvestigationTests.test_malformed_alert) ... ok
+test_missing_encoded_detection (test_investigation.InvestigationTests.test_missing_encoded_detection) ... ok
+test_missing_os_detection (test_investigation.InvestigationTests.test_missing_os_detection) ... ok
+test_mitre_coverage (test_investigation.InvestigationTests.test_mitre_coverage) ... ok
+test_normal_command (test_investigation.InvestigationTests.test_normal_command) ... ok
+test_null_command (test_investigation.InvestigationTests.test_null_command) ... ok
+test_process_relationship_count (test_investigation.InvestigationTests.test_process_relationship_count) ... ok
+test_total_events (test_investigation.InvestigationTests.test_total_events) ... ok
+test_unexpected_custom_detection (test_investigation.InvestigationTests.test_unexpected_custom_detection) ... ok
+test_unique_event_keys (test_investigation.InvestigationTests.test_unique_event_keys) ... ok
+test_valid_base64 (test_investigation.InvestigationTests.test_valid_base64) ... ok
+test_validation_process_relationship (test_investigation.InvestigationTests.test_validation_process_relationship) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.001s
+
+OK

@@ -1,0 +1,68 @@
+{
+  "total_unique_alerts": 13,
+  "duplicates": 0,
+  "parse_errors": [],
+  "datasets": {
+    "initial": 5,
+    "validation": 8
+  },
+  "rule_distribution": {
+    "92027": 7,
+    "92057": 2,
+    "92004": 2,
+    "100200": 1,
+    "100201": 1
+  },
+  "event_distribution": {
+    "1": 11,
+    "4104": 2
+  },
+  "mitre_techniques": [
+    "T1057",
+    "T1059.001",
+    "T1059.003",
+    "T1082"
+  ],
+  "decoded_commands": [
+    {
+      "record_id": "242042",
+      "decoded": "Write-Output 'SOC-P03-20261224-194726-S02'"
+    },
+    {
+      "record_id": "243467",
+      "decoded": "Write-Output 'SOC-P03-VAL-20261224-200042-T04'"
+    }
+  ],
+  "process_relationships": [
+    {
+      "dataset": "initial",
+      "parent_record": "242205",
+      "child_record": "242278",
+      "parent_image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+      "child_image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+      "parent_pid": "5860",
+      "child_pid": "8952",
+      "matched_guid": "{1ab00001-308a-6b2d-fa05-000000000e00}"
+    },
+    {
+      "dataset": "validation",
+      "parent_record": "243542",
+      "child_record": "243615",
+      "parent_image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+      "child_image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+      "parent_pid": "1860",
+      "child_pid": "11024",
+      "matched_guid": "{1ab00001-33aa-6b2d-0506-000000000e00}"
+    }
+  ],
+  "validation_checks": {
+    "T01_os_discovery": true,
+    "T02_process_discovery": true,
+    "T03_negative_control": true,
+    "T04_encoded_regression": true,
+    "T05_child_process_regression": true,
+    "custom_alert_scope": true
+  },
+  "checks_passed": 6,
+  "checks_total": 6
+}

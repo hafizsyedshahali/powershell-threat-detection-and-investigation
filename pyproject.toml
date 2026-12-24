@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psinvestigator"
+description = "Read-only investigation of PowerShell activity from Wazuh alerts and Windows event exports"
+readme = "README.md"
+# datetime.fromisoformat() accepts "+0500", "Z" and 7-digit fractions only since 3.11.
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Hafiz Syed Shah Ali" }]
+dynamic = ["version"]
+dependencies = []
+
+[project.urls]
+Portfolio = "https://shahali.dev"
+
+[project.scripts]
+psinvestigator = "psinvestigator.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "psinvestigator.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+# Hashed laboratory originals: never reformat.
+extend-exclude = ["original"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "PTH", "SIM"]
+# timezone.utc and datetime.UTC are the same object.
+ignore = ["UP017"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S603"]
+"scripts/check_docs.py" = ["S314"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+files = ["src"]

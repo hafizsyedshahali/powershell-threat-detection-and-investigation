@@ -1,0 +1,1453 @@
+{
+  "label": "Offline results from Wazuh rule engine code. Not live validation. Inputs are synthetic unless stated.",
+  "wazuh": {
+    "tag": "v4.14.11",
+    "commit": "8305693956b88042917970c8d22b1277d41865cf"
+  },
+  "not_covered": [
+    "decoders",
+    "threat-intelligence CDB lists (rules that need them are ignored)",
+    "manager configuration",
+    "the running manager"
+  ],
+  "rule_0": "rule 0, level 0 means no alert",
+  "live_alert_replay": [
+    {
+      "record_id": "241966",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "242042",
+      "observed_live": {
+        "rule": 92057,
+        "level": 12
+      },
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    {
+      "record_id": "242119",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "242205",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "242278",
+      "observed_live": {
+        "rule": 92004,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92004,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92004,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92004,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "2409",
+      "observed_live": {
+        "rule": 100200,
+        "level": 4
+      },
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    {
+      "record_id": "243218",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "2426",
+      "observed_live": {
+        "rule": 100201,
+        "level": 4
+      },
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100201,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100201,
+        "level": 3
+      }
+    },
+    {
+      "record_id": "243307",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "243390",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "243467",
+      "observed_live": {
+        "rule": 92057,
+        "level": 12
+      },
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    {
+      "record_id": "243542",
+      "observed_live": {
+        "rule": 92027,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    {
+      "record_id": "243615",
+      "observed_live": {
+        "rule": 92004,
+        "level": 4
+      },
+      "stock": {
+        "rule": 92004,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92004,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92004,
+        "level": 4
+      }
+    }
+  ],
+  "sibling_rules_combined_with_cim_query": {
+    "91803": {
+      "stock": {
+        "rule": 91803,
+        "level": 14
+      },
+      "deployed_v1": {
+        "rule": 91803,
+        "level": 14
+      },
+      "proposed_v2": {
+        "rule": 91803,
+        "level": 14
+      }
+    },
+    "91805": {
+      "stock": {
+        "rule": 91805,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91805,
+        "level": 3
+      }
+    },
+    "91806": {
+      "stock": {
+        "rule": 91806,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91806,
+        "level": 3
+      }
+    },
+    "91807": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100202,
+        "level": 3
+      }
+    },
+    "91808": {
+      "stock": {
+        "rule": 91808,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 91808,
+        "level": 3
+      },
+      "proposed_v2": {
+        "rule": 91808,
+        "level": 3
+      }
+    },
+    "91809": {
+      "stock": {
+        "rule": 91809,
+        "level": 10
+      },
+      "deployed_v1": {
+        "rule": 91809,
+        "level": 10
+      },
+      "proposed_v2": {
+        "rule": 91809,
+        "level": 10
+      }
+    },
+    "91810": {
+      "stock": {
+        "rule": 91810,
+        "level": 10
+      },
+      "deployed_v1": {
+        "rule": 91810,
+        "level": 10
+      },
+      "proposed_v2": {
+        "rule": 91810,
+        "level": 10
+      }
+    },
+    "91811": {
+      "stock": {
+        "rule": 91811,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91811,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91811,
+        "level": 4
+      }
+    },
+    "91812": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100202,
+        "level": 3
+      }
+    },
+    "91813": {
+      "stock": {
+        "rule": 91813,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 91813,
+        "level": 3
+      },
+      "proposed_v2": {
+        "rule": 91813,
+        "level": 3
+      }
+    },
+    "91814": {
+      "stock": {
+        "rule": 91814,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91814,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91814,
+        "level": 4
+      }
+    },
+    "91815": {
+      "stock": {
+        "rule": 91815,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91815,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91815,
+        "level": 4
+      }
+    },
+    "91816": {
+      "stock": {
+        "rule": 91816,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91816,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91816,
+        "level": 4
+      }
+    },
+    "91817": {
+      "stock": {
+        "rule": 91817,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91817,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91817,
+        "level": 4
+      }
+    },
+    "91818": {
+      "stock": {
+        "rule": 91818,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91818,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91818,
+        "level": 4
+      }
+    },
+    "91819": {
+      "stock": {
+        "rule": 91819,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91819,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91819,
+        "level": 4
+      }
+    },
+    "91820": {
+      "stock": {
+        "rule": 91820,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91820,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91820,
+        "level": 4
+      }
+    },
+    "91822": {
+      "stock": {
+        "rule": 91822,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 91822,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 91822,
+        "level": 12
+      }
+    },
+    "91823": {
+      "stock": {
+        "rule": 91823,
+        "level": 14
+      },
+      "deployed_v1": {
+        "rule": 91823,
+        "level": 14
+      },
+      "proposed_v2": {
+        "rule": 91823,
+        "level": 14
+      }
+    },
+    "91824": {
+      "stock": {
+        "rule": 91824,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91824,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91824,
+        "level": 4
+      }
+    },
+    "91825": {
+      "stock": {
+        "rule": 91825,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91825,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91825,
+        "level": 4
+      }
+    },
+    "91826": {
+      "stock": {
+        "rule": 91826,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91826,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91826,
+        "level": 4
+      }
+    },
+    "91827": {
+      "stock": {
+        "rule": 91827,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91827,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91827,
+        "level": 4
+      }
+    },
+    "91828": {
+      "stock": {
+        "rule": 91828,
+        "level": 6
+      },
+      "deployed_v1": {
+        "rule": 91828,
+        "level": 6
+      },
+      "proposed_v2": {
+        "rule": 91828,
+        "level": 6
+      }
+    },
+    "91829": {
+      "stock": {
+        "rule": 91829,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91829,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91829,
+        "level": 4
+      }
+    },
+    "91830": {
+      "stock": {
+        "rule": 91830,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91830,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91830,
+        "level": 4
+      }
+    },
+    "91831": {
+      "stock": {
+        "rule": 91831,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91831,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91831,
+        "level": 4
+      }
+    },
+    "91832": {
+      "stock": {
+        "rule": 91832,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91832,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91832,
+        "level": 4
+      }
+    },
+    "91833": {
+      "stock": {
+        "rule": 91833,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91833,
+        "level": 3
+      }
+    },
+    "91834": {
+      "stock": {
+        "rule": 91834,
+        "level": 6
+      },
+      "deployed_v1": {
+        "rule": 91834,
+        "level": 6
+      },
+      "proposed_v2": {
+        "rule": 91834,
+        "level": 6
+      }
+    },
+    "91835": {
+      "stock": {
+        "rule": 91835,
+        "level": 6
+      },
+      "deployed_v1": {
+        "rule": 91835,
+        "level": 6
+      },
+      "proposed_v2": {
+        "rule": 91835,
+        "level": 6
+      }
+    },
+    "91836": {
+      "stock": {
+        "rule": 91836,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91836,
+        "level": 3
+      }
+    },
+    "91837": {
+      "stock": {
+        "rule": 91837,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91837,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91837,
+        "level": 4
+      }
+    },
+    "91838": {
+      "stock": {
+        "rule": 91838,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91838,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91838,
+        "level": 4
+      }
+    },
+    "91839": {
+      "stock": {
+        "rule": 91839,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91839,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91839,
+        "level": 4
+      }
+    },
+    "91840": {
+      "stock": {
+        "rule": 91840,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91840,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91840,
+        "level": 4
+      }
+    },
+    "91841": {
+      "stock": {
+        "rule": 91841,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91841,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91841,
+        "level": 4
+      }
+    },
+    "91842": {
+      "stock": {
+        "rule": 91842,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 91842,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91842,
+        "level": 4
+      }
+    },
+    "91843": {
+      "stock": {
+        "rule": 91843,
+        "level": 3
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91843,
+        "level": 3
+      }
+    },
+    "91844": {
+      "stock": {
+        "rule": 91844,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91844,
+        "level": 12
+      }
+    },
+    "91845": {
+      "stock": {
+        "rule": 91845,
+        "level": 10
+      },
+      "deployed_v1": {
+        "rule": 91845,
+        "level": 10
+      },
+      "proposed_v2": {
+        "rule": 91845,
+        "level": 10
+      }
+    },
+    "91846": {
+      "stock": {
+        "rule": 91846,
+        "level": 10
+      },
+      "deployed_v1": {
+        "rule": 91846,
+        "level": 10
+      },
+      "proposed_v2": {
+        "rule": 91846,
+        "level": 10
+      }
+    }
+  },
+  "script_syntax_variants": {
+    "plain": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "different case": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "multi-line script": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "tab before cmdlet": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "tab before class": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "backtick continuation": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "alias gcim": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "quoted class": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "abbreviated -Class": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "other parameter first": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "WQL query": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "Get-WmiObject": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "class name built at run time": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "split across two Script Block events, part 1": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "split across two Script Block events, part 2": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "process class": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100201,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100201,
+        "level": 3
+      }
+    },
+    "comment only (false positive)": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "quoted text only (false positive)": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "class on a later line (false positive)": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 100200,
+        "level": 3
+      }
+    },
+    "similar class name": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "class after a pipe": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "Get-Date": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    }
+  },
+  "process_command_variants": {
+    "-EncodedCommand": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "-encodedc": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "-encoded": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "-encode": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "-encod": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "-enco": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "-enc": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "-en": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "-ec": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "-e": {
+      "stock": {
+        "rule": 92057,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 92057,
+        "level": 12
+      },
+      "proposed_v2": {
+        "rule": 92057,
+        "level": 12
+      }
+    },
+    "/enc": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "/EncodedCommand": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 100210,
+        "level": 12
+      }
+    },
+    "-ExecutionPolicy Bypass (control)": {
+      "stock": {
+        "rule": 92027,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92027,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92027,
+        "level": 4
+      }
+    },
+    "-EncodedCommand, explorer.exe parent": {
+      "stock": {
+        "rule": 0,
+        "level": 0
+      },
+      "deployed_v1": {
+        "rule": 0,
+        "level": 0
+      },
+      "proposed_v2": {
+        "rule": 0,
+        "level": 0
+      }
+    },
+    "cmd.exe": {
+      "stock": {
+        "rule": 92004,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92004,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92004,
+        "level": 4
+      }
+    },
+    "CMD.EXE in the command line": {
+      "stock": {
+        "rule": 92052,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92052,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92052,
+        "level": 4
+      }
+    },
+    "cmd without a path": {
+      "stock": {
+        "rule": 92052,
+        "level": 4
+      },
+      "deployed_v1": {
+        "rule": 92052,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 92052,
+        "level": 4
+      }
+    }
+  },
+  "deployment_test_string": {
+    "string assignment": {
+      "stock": {
+        "rule": 91844,
+        "level": 12
+      },
+      "deployed_v1": {
+        "rule": 100200,
+        "level": 4
+      },
+      "proposed_v2": {
+        "rule": 91844,
+        "level": 12
+      }
+    }
+  },
+  "random_scripts": {
+    "scripts": 6000,
+    "seed": 20261224,
+    "alerting_with_stock_rules": 5256,
+    "deployed_v1": {
+      "existing_alerts_replaced": 115,
+      "of_which_lower_severity": 14,
+      "new_alerts_on_otherwise_silent_scripts": 231
+    },
+    "proposed_v2": {
+      "existing_alerts_replaced": 0,
+      "of_which_lower_severity": 0,
+      "new_alerts_on_otherwise_silent_scripts": 744
+    }
+  },
+  "baseline_script_blocks": {
+    "label": "Replay of the 256 withheld baseline Script Blocks. Counts only.",
+    "blocks": 256,
+    "stock": {
+      "no alert": 230,
+      "rule 91816 level 4": 24,
+      "rule 91819 level 4": 2
+    },
+    "deployed_v1": {
+      "no alert": 230,
+      "rule 91816 level 4": 24,
+      "rule 91819 level 4": 2
+    },
+    "proposed_v2": {
+      "no alert": 230,
+      "rule 91816 level 4": 24,
+      "rule 91819 level 4": 2
+    }
+  }
+}

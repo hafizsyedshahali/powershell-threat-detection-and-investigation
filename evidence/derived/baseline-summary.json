@@ -1,0 +1,33 @@
+{
+  "label": "Derived counts. The source rows are withheld for privacy. They hold earlier lab work and are not a clean or production baseline.",
+  "powershell_events": 351,
+  "first_event_local": "12/24/2026 1:29:45 AM",
+  "last_event_local": "12/24/2026 7:42:51 PM",
+  "utc_offset": "+05:00",
+  "powershell_events_by_id": {
+    "40961": 31,
+    "40962": 31,
+    "4103": 2,
+    "4104": 256,
+    "53504": 31
+  },
+  "script_blocks_split_into_parts": 0,
+  "script_blocks_with_text": {
+    "Get-CimInstance": 11,
+    "Win32_OperatingSystem": 0,
+    "Win32_Process": 0
+  },
+  "powershell_process_creations": 31,
+  "powershell_processes_by_parent": {
+    "explorer.exe": 4,
+    "wazuh-agent.exe": 27
+  },
+  "not_verifiable_from_the_evidence_set": {
+    "all_sysmon_process_creations": 2507,
+    "note": "Recorded during the lab. The export holds only the PowerShell subset."
+  },
+  "sources": {
+    "powershell-baseline.csv": "5c944ad35f6187d221fcc8a90a0cc7a48df2297507ff5fb63d78b1605736f873",
+    "powershell-process-baseline.csv": "4a988b79af6ee0a386f1def46c5f355f56ab1e5364f69c66e1307dae1b484f1d"
+  }
+}

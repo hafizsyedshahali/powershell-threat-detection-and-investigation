@@ -1,0 +1,856 @@
+{
+  "schema_version": 1,
+  "tool": "psinvestigator 1.0.0",
+  "investigation_id": "SOC-P03-001",
+  "environment": "Controlled home lab, one Windows 11 endpoint",
+  "disposition": "Authorized benign simulation",
+  "result": "pass",
+  "inputs": [
+    {
+      "path": "wazuh/initial-wazuh-alerts.json",
+      "sha256": "b3c1363721f0212bfca1e4cb700a2dd90cfeac5771ae5afb137527f6a07c3a7b",
+      "records": 5
+    },
+    {
+      "path": "windows/simulation-processes.csv",
+      "sha256": "c810d086304bc9a65127c025a91cfdd109632e755cbd454a8aca89dae65c669f",
+      "records": 5
+    },
+    {
+      "path": "windows/simulation-scriptblocks.csv",
+      "sha256": "d9d89bf7800d71f4387cbe4b2e1d0e99ffdc68dd87dd00ae1122926b6d34ea65",
+      "records": 4
+    },
+    {
+      "path": "wazuh/live-validation-alerts.json",
+      "sha256": "ed8a7036782f1488e5d49d21d2d3cbe61028516e311116e0e61dc52e7228e418",
+      "records": 8
+    },
+    {
+      "path": "windows/validation-processes.csv",
+      "sha256": "27840e487d018a86e2376f0cc5820e60396d349945cb47ca52674823af60bd47",
+      "records": 6
+    },
+    {
+      "path": "windows/validation-scriptblocks.csv",
+      "sha256": "dacfbff503971ba4bed22a88426146243b1aeb9799fdc41d7b66b7681406e205",
+      "records": 5
+    }
+  ],
+  "issues": [],
+  "summary": {
+    "endpoint_records": 20,
+    "alerts": 13,
+    "duplicate_alerts_removed": 0,
+    "alerts_by_dataset": {
+      "initial": 5,
+      "validation": 8
+    },
+    "alerts_by_event_id": {
+      "1": 11,
+      "4104": 2
+    },
+    "alerts_by_rule": {
+      "92004": 2,
+      "92027": 7,
+      "92057": 2,
+      "100200": 1,
+      "100201": 1
+    },
+    "reconciliation": {
+      "matched": 13,
+      "no_alert": 7
+    },
+    "techniques": [
+      "T1057",
+      "T1059.001",
+      "T1059.003",
+      "T1082"
+    ],
+    "decoded_commands": 2,
+    "process_links": 2,
+    "script_blocks": 9,
+    "incomplete_script_blocks": 0
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "title": "Operating system discovery raises rule 100200",
+      "passed": true,
+      "detail": "record 2409: rule 100200 level 4"
+    },
+    {
+      "id": "T02",
+      "title": "Process discovery raises rule 100201",
+      "passed": true,
+      "detail": "record 2426: rule 100201 level 4"
+    },
+    {
+      "id": "T03",
+      "title": "Get-Date raises neither custom rule",
+      "passed": true,
+      "detail": "record 2444 recorded on the endpoint; rules did not fire"
+    },
+    {
+      "id": "T04",
+      "title": "Encoded command still raises rule 92057",
+      "passed": true,
+      "detail": "record 243467: rule 92057 level 12"
+    },
+    {
+      "id": "T05",
+      "title": "cmd.exe child still raises rule 92004",
+      "passed": true,
+      "detail": "record 243615: rule 92004 level 4"
+    },
+    {
+      "id": "SCOPE",
+      "title": "The custom rules raise no other alert",
+      "passed": true,
+      "detail": "records with these rules: 2409, 2426"
+    }
+  ],
+  "timeline": [
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "241966",
+      "scenario": "S01",
+      "event_time_utc": "2026-12-24T14:47:26.893Z",
+      "alert_time_utc": "2026-12-24T14:47:27.405Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242042",
+      "scenario": "S02",
+      "event_time_utc": "2026-12-24T14:47:30.926Z",
+      "alert_time_utc": "2026-12-24T14:47:31.966Z",
+      "event_id": "1",
+      "rule_id": "92057",
+      "level": 12,
+      "description": "Powershell.exe spawned a powershell process which executed a base64 encoded command",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242119",
+      "scenario": "S03",
+      "event_time_utc": "2026-12-24T14:47:34.688Z",
+      "alert_time_utc": "2026-12-24T14:47:35.718Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242205",
+      "scenario": "S04",
+      "event_time_utc": "2026-12-24T14:47:38.604Z",
+      "alert_time_utc": "2026-12-24T14:47:39.625Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242278",
+      "scenario": "S04",
+      "event_time_utc": "2026-12-24T14:47:39.319Z",
+      "alert_time_utc": "2026-12-24T14:47:40.851Z",
+      "event_id": "1",
+      "rule_id": "92004",
+      "level": 4,
+      "description": "Powershell process spawned Windows command shell instance",
+      "techniques": [
+        "T1059.003"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243218",
+      "scenario": "T01",
+      "event_time_utc": "2026-12-24T15:00:42.687Z",
+      "alert_time_utc": "2026-12-24T15:00:43.771Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "2409",
+      "scenario": "T01",
+      "event_time_utc": "2026-12-24T15:00:43.195Z",
+      "alert_time_utc": "2026-12-24T15:00:43.490Z",
+      "event_id": "4104",
+      "rule_id": "100200",
+      "level": 4,
+      "description": "PowerShell CIM operating system discovery observed",
+      "techniques": [
+        "T1082"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243307",
+      "scenario": "T02",
+      "event_time_utc": "2026-12-24T15:00:46.638Z",
+      "alert_time_utc": "2026-12-24T15:00:47.649Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "2426",
+      "scenario": "T02",
+      "event_time_utc": "2026-12-24T15:00:47.134Z",
+      "alert_time_utc": "2026-12-24T15:00:47.369Z",
+      "event_id": "4104",
+      "rule_id": "100201",
+      "level": 4,
+      "description": "PowerShell CIM process discovery observed",
+      "techniques": [
+        "T1057"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243390",
+      "scenario": "T03",
+      "event_time_utc": "2026-12-24T15:00:50.508Z",
+      "alert_time_utc": "2026-12-24T15:00:51.615Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243467",
+      "scenario": "T04",
+      "event_time_utc": "2026-12-24T15:00:54.348Z",
+      "alert_time_utc": "2026-12-24T15:00:55.354Z",
+      "event_id": "1",
+      "rule_id": "92057",
+      "level": 12,
+      "description": "Powershell.exe spawned a powershell process which executed a base64 encoded command",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243542",
+      "scenario": "T05",
+      "event_time_utc": "2026-12-24T15:00:58.062Z",
+      "alert_time_utc": "2026-12-24T15:00:59.059Z",
+      "event_id": "1",
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "techniques": [
+        "T1059.001"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243615",
+      "scenario": "T05",
+      "event_time_utc": "2026-12-24T15:00:58.748Z",
+      "alert_time_utc": "2026-12-24T15:01:00.247Z",
+      "event_id": "1",
+      "rule_id": "92004",
+      "level": 4,
+      "description": "Powershell process spawned Windows command shell instance",
+      "techniques": [
+        "T1059.003"
+      ]
+    }
+  ],
+  "encoded_commands": [
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242042",
+      "status": "decoded",
+      "decoded_text": "Write-Output 'SOC-P03-20261224-194726-S02'"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243467",
+      "status": "decoded",
+      "decoded_text": "Write-Output 'SOC-P03-VAL-20261224-200042-T04'"
+    }
+  ],
+  "process_ancestry": [
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "241966",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 11436,
+      "process_guid": "1ab00001-307e-6b2d-f705-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242042",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 7464,
+      "process_guid": "1ab00001-3082-6b2d-f805-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242119",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 8604,
+      "process_guid": "1ab00001-3086-6b2d-f905-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242205",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 5860,
+      "process_guid": "1ab00001-308a-6b2d-fa05-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "initial",
+      "agent_id": "002",
+      "record_id": "242278",
+      "status": "linked",
+      "process": "cmd.exe",
+      "process_id": 8952,
+      "process_guid": "1ab00001-308b-6b2d-fb05-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 5860,
+      "parent_process_guid": "1ab00001-308a-6b2d-fa05-000000000e00",
+      "parent_record_id": "242205"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243218",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 10880,
+      "process_guid": "1ab00001-339a-6b2d-0106-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243307",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 440,
+      "process_guid": "1ab00001-339e-6b2d-0206-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243390",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 11480,
+      "process_guid": "1ab00001-33a2-6b2d-0306-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243467",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 13120,
+      "process_guid": "1ab00001-33a6-6b2d-0406-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243542",
+      "status": "parent_not_observed",
+      "process": "powershell.exe",
+      "process_id": 1860,
+      "process_guid": "1ab00001-33aa-6b2d-0506-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 13036,
+      "parent_process_guid": "1ab00001-2f65-6b2d-f405-000000000e00",
+      "parent_record_id": null
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "243615",
+      "status": "linked",
+      "process": "cmd.exe",
+      "process_id": 11024,
+      "process_guid": "1ab00001-33aa-6b2d-0606-000000000e00",
+      "parent_process": "powershell.exe",
+      "parent_process_id": 1860,
+      "parent_process_guid": "1ab00001-33aa-6b2d-0506-000000000e00",
+      "parent_record_id": "243542"
+    }
+  ],
+  "script_block_links": [
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "2409",
+      "script_block_id": "4daaea53-8700-4696-beb2-fa1b4b0aa296",
+      "status": "corroborated",
+      "process_record_id": "243218",
+      "process_guid": "1ab00001-339a-6b2d-0106-000000000e00"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": "002",
+      "record_id": "2426",
+      "script_block_id": "36df12e9-188c-4408-8bf1-049dda157b44",
+      "status": "corroborated",
+      "process_record_id": "243307",
+      "process_guid": "1ab00001-339e-6b2d-0206-000000000e00"
+    },
+    {
+      "dataset": "initial",
+      "agent_id": null,
+      "record_id": "2392",
+      "script_block_id": "6b47e8d4-79bf-4656-8252-8b93e54e4f00",
+      "status": "content_only",
+      "process_record_id": "242205",
+      "process_guid": "1ab00001-308a-6b2d-fa05-000000000e00"
+    },
+    {
+      "dataset": "initial",
+      "agent_id": null,
+      "record_id": "2375",
+      "script_block_id": "b41ff27b-a499-4e6f-bf39-af4f79d42493",
+      "status": "content_only",
+      "process_record_id": "242119",
+      "process_guid": "1ab00001-3086-6b2d-f905-000000000e00"
+    },
+    {
+      "dataset": "initial",
+      "agent_id": null,
+      "record_id": "2370",
+      "script_block_id": "ce01fc34-a1b8-4283-b24b-f26d1a47756f",
+      "status": "content_only",
+      "process_record_id": "242042",
+      "process_guid": "1ab00001-3082-6b2d-f805-000000000e00"
+    },
+    {
+      "dataset": "initial",
+      "agent_id": null,
+      "record_id": "2365",
+      "script_block_id": "f916401f-3bfa-42d4-bd57-a3d661b3cb92",
+      "status": "content_only",
+      "process_record_id": "241966",
+      "process_guid": "1ab00001-307e-6b2d-f705-000000000e00"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": null,
+      "record_id": "2456",
+      "script_block_id": "c7a8b67f-54e6-40eb-867a-91bccaa79215",
+      "status": "content_only",
+      "process_record_id": "243542",
+      "process_guid": "1ab00001-33aa-6b2d-0506-000000000e00"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": null,
+      "record_id": "2451",
+      "script_block_id": "1fd53510-ac98-4aaf-8a54-e016d0856941",
+      "status": "content_only",
+      "process_record_id": "243467",
+      "process_guid": "1ab00001-33a6-6b2d-0406-000000000e00"
+    },
+    {
+      "dataset": "validation",
+      "agent_id": null,
+      "record_id": "2444",
+      "script_block_id": "d22b6858-1662-41b2-9c6f-500f917c8058",
+      "status": "content_only",
+      "process_record_id": "243390",
+      "process_guid": "1ab00001-33a2-6b2d-0306-000000000e00"
+    }
+  ],
+  "reconciliation": [
+    {
+      "scenario": "S01",
+      "event_time_utc": "2026-12-24T14:47:26.893Z",
+      "event_id": "1",
+      "record_id": "241966",
+      "process_guid": "1ab00001-307e-6b2d-f705-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T14:47:27.405Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "S01",
+      "event_time_utc": "2026-12-24T14:47:27Z",
+      "event_id": "4104",
+      "record_id": "2365",
+      "process_guid": null,
+      "script_block_id": "f916401f-3bfa-42d4-bd57-a3d661b3cb92",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "S02",
+      "event_time_utc": "2026-12-24T14:47:30.926Z",
+      "event_id": "1",
+      "record_id": "242042",
+      "process_guid": "1ab00001-3082-6b2d-f805-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92057",
+      "level": 12,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T14:47:31.966Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "S02",
+      "event_time_utc": "2026-12-24T14:47:31Z",
+      "event_id": "4104",
+      "record_id": "2370",
+      "process_guid": null,
+      "script_block_id": "ce01fc34-a1b8-4283-b24b-f26d1a47756f",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "S03",
+      "event_time_utc": "2026-12-24T14:47:34.688Z",
+      "event_id": "1",
+      "record_id": "242119",
+      "process_guid": "1ab00001-3086-6b2d-f905-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T14:47:35.718Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "S03",
+      "event_time_utc": "2026-12-24T14:47:35Z",
+      "event_id": "4104",
+      "record_id": "2375",
+      "process_guid": null,
+      "script_block_id": "b41ff27b-a499-4e6f-bf39-af4f79d42493",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "S04",
+      "event_time_utc": "2026-12-24T14:47:38.604Z",
+      "event_id": "1",
+      "record_id": "242205",
+      "process_guid": "1ab00001-308a-6b2d-fa05-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T14:47:39.625Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "S04",
+      "event_time_utc": "2026-12-24T14:47:39Z",
+      "event_id": "4104",
+      "record_id": "2392",
+      "process_guid": null,
+      "script_block_id": "6b47e8d4-79bf-4656-8252-8b93e54e4f00",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "S04",
+      "event_time_utc": "2026-12-24T14:47:39.319Z",
+      "event_id": "1",
+      "record_id": "242278",
+      "process_guid": "1ab00001-308b-6b2d-fb05-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92004",
+      "level": 4,
+      "techniques": "T1059.003",
+      "alert_time_utc": "2026-12-24T14:47:40.851Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T01",
+      "event_time_utc": "2026-12-24T15:00:42.687Z",
+      "event_id": "1",
+      "record_id": "243218",
+      "process_guid": "1ab00001-339a-6b2d-0106-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T15:00:43.771Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T01",
+      "event_time_utc": "2026-12-24T15:00:43.195Z",
+      "event_id": "4104",
+      "record_id": "2409",
+      "process_guid": null,
+      "script_block_id": "4daaea53-8700-4696-beb2-fa1b4b0aa296",
+      "status": "matched",
+      "rule_id": "100200",
+      "level": 4,
+      "techniques": "T1082",
+      "alert_time_utc": "2026-12-24T15:00:43.490Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T02",
+      "event_time_utc": "2026-12-24T15:00:46.638Z",
+      "event_id": "1",
+      "record_id": "243307",
+      "process_guid": "1ab00001-339e-6b2d-0206-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T15:00:47.649Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T02",
+      "event_time_utc": "2026-12-24T15:00:47.134Z",
+      "event_id": "4104",
+      "record_id": "2426",
+      "process_guid": null,
+      "script_block_id": "36df12e9-188c-4408-8bf1-049dda157b44",
+      "status": "matched",
+      "rule_id": "100201",
+      "level": 4,
+      "techniques": "T1057",
+      "alert_time_utc": "2026-12-24T15:00:47.369Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T03",
+      "event_time_utc": "2026-12-24T15:00:50.508Z",
+      "event_id": "1",
+      "record_id": "243390",
+      "process_guid": "1ab00001-33a2-6b2d-0306-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T15:00:51.615Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T03",
+      "event_time_utc": "2026-12-24T15:00:51Z",
+      "event_id": "4104",
+      "record_id": "2444",
+      "process_guid": null,
+      "script_block_id": "d22b6858-1662-41b2-9c6f-500f917c8058",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "T04",
+      "event_time_utc": "2026-12-24T15:00:54Z",
+      "event_id": "4104",
+      "record_id": "2451",
+      "process_guid": null,
+      "script_block_id": "1fd53510-ac98-4aaf-8a54-e016d0856941",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "T04",
+      "event_time_utc": "2026-12-24T15:00:54.348Z",
+      "event_id": "1",
+      "record_id": "243467",
+      "process_guid": "1ab00001-33a6-6b2d-0406-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92057",
+      "level": 12,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T15:00:55.354Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T05",
+      "event_time_utc": "2026-12-24T15:00:58Z",
+      "event_id": "4104",
+      "record_id": "2456",
+      "process_guid": null,
+      "script_block_id": "c7a8b67f-54e6-40eb-867a-91bccaa79215",
+      "status": "no_alert",
+      "rule_id": null,
+      "level": null,
+      "techniques": null,
+      "alert_time_utc": null,
+      "differences": "",
+      "disposition": "Authorized benign simulation. No alert exported; delivery to the manager unverified"
+    },
+    {
+      "scenario": "T05",
+      "event_time_utc": "2026-12-24T15:00:58.062Z",
+      "event_id": "1",
+      "record_id": "243542",
+      "process_guid": "1ab00001-33aa-6b2d-0506-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92027",
+      "level": 4,
+      "techniques": "T1059.001",
+      "alert_time_utc": "2026-12-24T15:00:59.059Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    },
+    {
+      "scenario": "T05",
+      "event_time_utc": "2026-12-24T15:00:58.748Z",
+      "event_id": "1",
+      "record_id": "243615",
+      "process_guid": "1ab00001-33aa-6b2d-0606-000000000e00",
+      "script_block_id": null,
+      "status": "matched",
+      "rule_id": "92004",
+      "level": 4,
+      "techniques": "T1059.003",
+      "alert_time_utc": "2026-12-24T15:01:00.247Z",
+      "differences": "",
+      "disposition": "Authorized benign simulation"
+    }
+  ]
+}

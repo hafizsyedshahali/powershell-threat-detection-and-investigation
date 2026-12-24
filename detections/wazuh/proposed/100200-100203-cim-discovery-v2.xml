@@ -1,0 +1,59 @@
+<!--
+  PROPOSED IMPROVEMENT. Checked offline only, never deployed or live validated.
+
+  Replaces the deployed v1 rules 100200 and 100201. Differences:
+  - Level 3 instead of 4, so built-in siblings of level 3 and above are evaluated first.
+  - Wazuh tries the built-in level 0 rules 91807 and 91812 first and stops there. The second pair
+    attaches below them, after their own children, so these scripts are covered too.
+  - Also matches gcim, Get-WmiObject, gwmi, other parameter orders, quoted class names, WQL queries
+    and backtick line continuation.
+  - The agent sends line breaks as spaces, so a rule cannot see where a line ends. Tabs inside a line
+    arrive as the two characters \t, which hides the word boundary. The pattern allows for that.
+-->
+<group name="local,windows,powershell,">
+
+  <rule id="100200" level="3">
+    <if_sid>91802</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)(?:\b|\\t)(?:Get-CimInstance|gcim|Get-WmiObject|gwmi)\b[^|;{}]{0,200}?(?:\b|\\t)Win32_OperatingSystem\b</field>
+    <description>PowerShell CIM or WMI operating system discovery observed</description>
+    <mitre>
+      <id>T1082</id>
+    </mitre>
+    <group>system_discovery,</group>
+  </rule>
+
+  <rule id="100201" level="3">
+    <if_sid>91802</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)(?:\b|\\t)(?:Get-CimInstance|gcim|Get-WmiObject|gwmi)\b[^|;{}]{0,200}?(?:\b|\\t)Win32_Process\b</field>
+    <description>PowerShell CIM or WMI process discovery observed</description>
+    <mitre>
+      <id>T1057</id>
+    </mitre>
+    <group>process_discovery,</group>
+  </rule>
+
+  <rule id="100202" level="3">
+    <if_sid>91807, 91812</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)(?:\b|\\t)(?:Get-CimInstance|gcim|Get-WmiObject|gwmi)\b[^|;{}]{0,200}?(?:\b|\\t)Win32_OperatingSystem\b</field>
+    <description>PowerShell CIM or WMI operating system discovery observed</description>
+    <mitre>
+      <id>T1082</id>
+    </mitre>
+    <group>system_discovery,</group>
+  </rule>
+
+  <rule id="100203" level="3">
+    <if_sid>91807, 91812</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)(?:\b|\\t)(?:Get-CimInstance|gcim|Get-WmiObject|gwmi)\b[^|;{}]{0,200}?(?:\b|\\t)Win32_Process\b</field>
+    <description>PowerShell CIM or WMI process discovery observed</description>
+    <mitre>
+      <id>T1057</id>
+    </mitre>
+    <group>process_discovery,</group>
+  </rule>
+
+</group>

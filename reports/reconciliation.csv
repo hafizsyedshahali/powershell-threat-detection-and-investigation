@@ -1,0 +1,21 @@
+scenario,event_time_utc,event_id,record_id,process_guid,script_block_id,status,rule_id,level,techniques,alert_time_utc,differences,disposition
+S01,2026-12-24T14:47:26.893Z,1,241966,1ab00001-307e-6b2d-f705-000000000e00,,matched,92027,4,T1059.001,2026-12-24T14:47:27.405Z,,Authorized benign simulation
+S01,2026-12-24T14:47:27Z,4104,2365,,f916401f-3bfa-42d4-bd57-a3d661b3cb92,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+S02,2026-12-24T14:47:30.926Z,1,242042,1ab00001-3082-6b2d-f805-000000000e00,,matched,92057,12,T1059.001,2026-12-24T14:47:31.966Z,,Authorized benign simulation
+S02,2026-12-24T14:47:31Z,4104,2370,,ce01fc34-a1b8-4283-b24b-f26d1a47756f,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+S03,2026-12-24T14:47:34.688Z,1,242119,1ab00001-3086-6b2d-f905-000000000e00,,matched,92027,4,T1059.001,2026-12-24T14:47:35.718Z,,Authorized benign simulation
+S03,2026-12-24T14:47:35Z,4104,2375,,b41ff27b-a499-4e6f-bf39-af4f79d42493,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+S04,2026-12-24T14:47:38.604Z,1,242205,1ab00001-308a-6b2d-fa05-000000000e00,,matched,92027,4,T1059.001,2026-12-24T14:47:39.625Z,,Authorized benign simulation
+S04,2026-12-24T14:47:39Z,4104,2392,,6b47e8d4-79bf-4656-8252-8b93e54e4f00,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+S04,2026-12-24T14:47:39.319Z,1,242278,1ab00001-308b-6b2d-fb05-000000000e00,,matched,92004,4,T1059.003,2026-12-24T14:47:40.851Z,,Authorized benign simulation
+T01,2026-12-24T15:00:42.687Z,1,243218,1ab00001-339a-6b2d-0106-000000000e00,,matched,92027,4,T1059.001,2026-12-24T15:00:43.771Z,,Authorized benign simulation
+T01,2026-12-24T15:00:43.195Z,4104,2409,,4daaea53-8700-4696-beb2-fa1b4b0aa296,matched,100200,4,T1082,2026-12-24T15:00:43.490Z,,Authorized benign simulation
+T02,2026-12-24T15:00:46.638Z,1,243307,1ab00001-339e-6b2d-0206-000000000e00,,matched,92027,4,T1059.001,2026-12-24T15:00:47.649Z,,Authorized benign simulation
+T02,2026-12-24T15:00:47.134Z,4104,2426,,36df12e9-188c-4408-8bf1-049dda157b44,matched,100201,4,T1057,2026-12-24T15:00:47.369Z,,Authorized benign simulation
+T03,2026-12-24T15:00:50.508Z,1,243390,1ab00001-33a2-6b2d-0306-000000000e00,,matched,92027,4,T1059.001,2026-12-24T15:00:51.615Z,,Authorized benign simulation
+T03,2026-12-24T15:00:51Z,4104,2444,,d22b6858-1662-41b2-9c6f-500f917c8058,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+T04,2026-12-24T15:00:54Z,4104,2451,,1fd53510-ac98-4aaf-8a54-e016d0856941,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+T04,2026-12-24T15:00:54.348Z,1,243467,1ab00001-33a6-6b2d-0406-000000000e00,,matched,92057,12,T1059.001,2026-12-24T15:00:55.354Z,,Authorized benign simulation
+T05,2026-12-24T15:00:58Z,4104,2456,,c7a8b67f-54e6-40eb-867a-91bccaa79215,no_alert,,,,,,Authorized benign simulation. No alert exported; delivery to the manager unverified
+T05,2026-12-24T15:00:58.062Z,1,243542,1ab00001-33aa-6b2d-0506-000000000e00,,matched,92027,4,T1059.001,2026-12-24T15:00:59.059Z,,Authorized benign simulation
+T05,2026-12-24T15:00:58.748Z,1,243615,1ab00001-33aa-6b2d-0606-000000000e00,,matched,92004,4,T1059.003,2026-12-24T15:01:00.247Z,,Authorized benign simulation

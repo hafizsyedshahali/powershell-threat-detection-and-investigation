@@ -1,0 +1,20 @@
+<!--
+  PROPOSED IMPROVEMENT. Checked offline only, never deployed or live validated.
+
+  Built-in rule 92057 (Wazuh 4.14.11) lists -e, -ec, -en, -enco and -encode, but not -enc, -encod,
+  -encoded, -encodedc... or the "/" prefix. Those commands raise only rule 92027 (level 4). This child
+  of 92027 raises them to the level of 92057. Like both built-in rules, it needs a PowerShell parent.
+-->
+<group name="local,windows,sysmon,">
+
+  <rule id="100210" level="12">
+    <if_sid>92027</if_sid>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)\s[-/](?:e|ec|en|enc|enco|encod|encode|encoded|encodedc[a-z]*)\s+[\\"']*[A-Za-z0-9+/]{4,}</field>
+    <description>PowerShell started PowerShell with an abbreviated encoded command parameter</description>
+    <mitre>
+      <id>T1059.001</id>
+    </mitre>
+    <group>encoded_command,</group>
+  </rule>
+
+</group>

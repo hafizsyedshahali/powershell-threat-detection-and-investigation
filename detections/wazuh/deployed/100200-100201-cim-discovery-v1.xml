@@ -1,0 +1,25 @@
+<group name="local,windows,powershell,">
+
+  <rule id="100200" level="4">
+    <if_sid>91802</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)\bGet-CimInstance\s+(?:-ClassName\s+)?Win32_OperatingSystem\b</field>
+    <description>PowerShell CIM operating system discovery observed</description>
+    <mitre>
+      <id>T1082</id>
+    </mitre>
+    <group>system_discovery,</group>
+  </rule>
+
+  <rule id="100201" level="4">
+    <if_sid>91802</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)\bGet-CimInstance\s+(?:-ClassName\s+)?Win32_Process\b</field>
+    <description>PowerShell CIM process discovery observed</description>
+    <mitre>
+      <id>T1057</id>
+    </mitre>
+    <group>process_discovery,</group>
+  </rule>
+
+</group>

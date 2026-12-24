@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Hashed files must keep their exact bytes.
+evidence/** -text
+detections/** -text
+original/** -text

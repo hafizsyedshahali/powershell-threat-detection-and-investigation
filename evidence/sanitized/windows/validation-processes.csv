@@ -1,0 +1,145 @@
+﻿"TimeCreated","Id","RecordId","Message"
+"12/24/2026 8:00:58 PM","1","243615","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:58.742
+ProcessGuid: {1ab00001-33aa-6b2d-0606-000000000e00}
+ProcessId: 11024
+Image: C:\Windows\System32\cmd.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows Command Processor
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: Cmd.Exe
+CommandLine: ""C:\WINDOWS\system32\cmd.exe"" /c echo SOC-P03-VAL-20261224-200042-T05-CHILD
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=27ECB7025769382B16D5355983E8990F027D9F1F51C815B866B9A67CB234B4AE
+ParentProcessGuid: {1ab00001-33aa-6b2d-0506-000000000e00}
+ParentProcessId: 1860
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -Command ""Write-Output 'SOC-P03-VAL-20261224-200042-T05'; cmd.exe /c echo SOC-P03-VAL-20261224-200042-T05-CHILD""
+ParentUser: LAB-WIN-01\labuser"
+"12/24/2026 8:00:58 PM","1","243542","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:58.036
+ProcessGuid: {1ab00001-33aa-6b2d-0506-000000000e00}
+ProcessId: 1860
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows PowerShell
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: PowerShell.EXE
+CommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -Command ""Write-Output 'SOC-P03-VAL-20261224-200042-T05'; cmd.exe /c echo SOC-P03-VAL-20261224-200042-T05-CHILD""
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=7C6EC202E075115757C0C4C93E18B029F6346813C992DD7A33D53D154283EF60
+ParentProcessGuid: {1ab00001-2f65-6b2d-f405-000000000e00}
+ParentProcessId: 13036
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" 
+ParentUser: LAB-WIN-01\labuser"
+"12/24/2026 8:00:54 PM","1","243467","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:54.337
+ProcessGuid: {1ab00001-33a6-6b2d-0406-000000000e00}
+ProcessId: 13120
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows PowerShell
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: PowerShell.EXE
+CommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAFMATwBDAC0AUAAwADMALQBWAEEATAAtADIAMAAyADYAMQAyADIANAAtADIAMAAwADAANAAyAC0AVAAwADQAJwA=
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=7C6EC202E075115757C0C4C93E18B029F6346813C992DD7A33D53D154283EF60
+ParentProcessGuid: {1ab00001-2f65-6b2d-f405-000000000e00}
+ParentProcessId: 13036
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" 
+ParentUser: LAB-WIN-01\labuser"
+"12/24/2026 8:00:50 PM","1","243390","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:50.491
+ProcessGuid: {1ab00001-33a2-6b2d-0306-000000000e00}
+ProcessId: 11480
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows PowerShell
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: PowerShell.EXE
+CommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -Command ""Write-Output 'SOC-P03-VAL-20261224-200042-T03'; Get-Date""
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=7C6EC202E075115757C0C4C93E18B029F6346813C992DD7A33D53D154283EF60
+ParentProcessGuid: {1ab00001-2f65-6b2d-f405-000000000e00}
+ParentProcessId: 13036
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" 
+ParentUser: LAB-WIN-01\labuser"
+"12/24/2026 8:00:46 PM","1","243307","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:46.613
+ProcessGuid: {1ab00001-339e-6b2d-0206-000000000e00}
+ProcessId: 440
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows PowerShell
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: PowerShell.EXE
+CommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -Command ""Write-Output 'SOC-P03-VAL-20261224-200042-T02'; Get-CimInstance -ClassName Win32_Process | Select-Object -First 5 Name, ProcessId""
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=7C6EC202E075115757C0C4C93E18B029F6346813C992DD7A33D53D154283EF60
+ParentProcessGuid: {1ab00001-2f65-6b2d-f405-000000000e00}
+ParentProcessId: 13036
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" 
+ParentUser: LAB-WIN-01\labuser"
+"12/24/2026 8:00:42 PM","1","243218","Process Create:
+RuleName: -
+UtcTime: 2026-12-24 15:00:42.676
+ProcessGuid: {1ab00001-339a-6b2d-0106-000000000e00}
+ProcessId: 10880
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+FileVersion: 10.0.26100.9549 (WinBuild.160101.0800)
+Description: Windows PowerShell
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: PowerShell.EXE
+CommandLine: ""C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoProfile -Command ""Write-Output 'SOC-P03-VAL-20261224-200042-T01'; Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version""
+CurrentDirectory: C:\WINDOWS\system32\
+User: LAB-WIN-01\labuser
+LogonGuid: {1ab00001-0000-0000-0000-000000000000}
+LogonId: 0x1ab001
+TerminalSessionId: 3
+IntegrityLevel: High
+Hashes: SHA256=7C6EC202E075115757C0C4C93E18B029F6346813C992DD7A33D53D154283EF60
+ParentProcessGuid: {1ab00001-2f65-6b2d-f405-000000000e00}
+ParentProcessId: 13036
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: ""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" 
+ParentUser: LAB-WIN-01\labuser"

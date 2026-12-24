@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="Alert outcome of all 20 endpoint records, by scenario" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="880" height="410" fill="#fff"/>
+<text x="24" y="32" text-anchor="start" font-size="17" fill="#191919" font-weight="600">Alert outcome of all 20 endpoint records, by scenario</text>
+<text x="420" y="66" text-anchor="start" font-size="12" fill="#666666" font-weight="400">PowerShell process</text>
+<text x="570" y="66" text-anchor="start" font-size="12" fill="#666666" font-weight="400">Script Block</text>
+<text x="720" y="66" text-anchor="start" font-size="12" fill="#666666" font-weight="400">cmd.exe child</text>
+<line x1="24" y1="110" x2="856" y2="110" stroke="#e4e4e4"/>
+<text x="24" y="100" text-anchor="start" font-size="13" fill="#191919" font-weight="600">S01</text>
+<text x="64" y="100" text-anchor="start" font-size="13" fill="#191919" font-weight="400">Plain PowerShell child process</text>
+<circle cx="426" cy="96" r="6" fill="#257de0"/>
+<text x="440" y="100" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="96" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="100" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<line x1="24" y1="140" x2="856" y2="140" stroke="#e4e4e4"/>
+<text x="24" y="130" text-anchor="start" font-size="13" fill="#191919" font-weight="600">S02</text>
+<text x="64" y="130" text-anchor="start" font-size="13" fill="#191919" font-weight="400">Harmless encoded command</text>
+<circle cx="426" cy="126" r="6" fill="#f47230"/>
+<text x="440" y="130" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92057 (level 12)</text>
+<circle cx="576" cy="126" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="130" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<line x1="24" y1="170" x2="856" y2="170" stroke="#e4e4e4"/>
+<text x="24" y="160" text-anchor="start" font-size="13" fill="#191919" font-weight="600">S03</text>
+<text x="64" y="160" text-anchor="start" font-size="13" fill="#191919" font-weight="400">CIM operating system discovery, before the custom rules</text>
+<circle cx="426" cy="156" r="6" fill="#257de0"/>
+<text x="440" y="160" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="156" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="160" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<line x1="24" y1="200" x2="856" y2="200" stroke="#e4e4e4"/>
+<text x="24" y="190" text-anchor="start" font-size="13" fill="#191919" font-weight="600">S04</text>
+<text x="64" y="190" text-anchor="start" font-size="13" fill="#191919" font-weight="400">PowerShell starts cmd.exe</text>
+<circle cx="426" cy="186" r="6" fill="#257de0"/>
+<text x="440" y="190" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="186" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="190" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<circle cx="726" cy="186" r="6" fill="#257de0"/>
+<text x="740" y="190" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92004 (level 4)</text>
+<line x1="24" y1="242" x2="856" y2="242" stroke="#e4e4e4"/>
+<text x="24" y="232" text-anchor="start" font-size="13" fill="#191919" font-weight="600">T01</text>
+<text x="64" y="232" text-anchor="start" font-size="13" fill="#191919" font-weight="400">CIM operating system discovery</text>
+<circle cx="426" cy="228" r="6" fill="#257de0"/>
+<text x="440" y="232" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="228" r="6" fill="#257de0"/>
+<text x="590" y="232" text-anchor="start" font-size="12" fill="#191919" font-weight="400">100200 (level 4)</text>
+<line x1="24" y1="272" x2="856" y2="272" stroke="#e4e4e4"/>
+<text x="24" y="262" text-anchor="start" font-size="13" fill="#191919" font-weight="600">T02</text>
+<text x="64" y="262" text-anchor="start" font-size="13" fill="#191919" font-weight="400">CIM process discovery</text>
+<circle cx="426" cy="258" r="6" fill="#257de0"/>
+<text x="440" y="262" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="258" r="6" fill="#257de0"/>
+<text x="590" y="262" text-anchor="start" font-size="12" fill="#191919" font-weight="400">100201 (level 4)</text>
+<line x1="24" y1="302" x2="856" y2="302" stroke="#e4e4e4"/>
+<text x="24" y="292" text-anchor="start" font-size="13" fill="#191919" font-weight="600">T03</text>
+<text x="64" y="292" text-anchor="start" font-size="13" fill="#191919" font-weight="400">Get-Date control</text>
+<circle cx="426" cy="288" r="6" fill="#257de0"/>
+<text x="440" y="292" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="576" cy="288" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="292" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<line x1="24" y1="332" x2="856" y2="332" stroke="#e4e4e4"/>
+<text x="24" y="322" text-anchor="start" font-size="13" fill="#191919" font-weight="600">T04</text>
+<text x="64" y="322" text-anchor="start" font-size="13" fill="#191919" font-weight="400">Harmless encoded command</text>
+<circle cx="576" cy="318" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="322" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<circle cx="426" cy="318" r="6" fill="#f47230"/>
+<text x="440" y="322" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92057 (level 12)</text>
+<line x1="24" y1="362" x2="856" y2="362" stroke="#e4e4e4"/>
+<text x="24" y="352" text-anchor="start" font-size="13" fill="#191919" font-weight="600">T05</text>
+<text x="64" y="352" text-anchor="start" font-size="13" fill="#191919" font-weight="400">PowerShell starts cmd.exe</text>
+<circle cx="576" cy="348" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="590" y="352" text-anchor="start" font-size="12" fill="#666666" font-weight="400">no alert</text>
+<circle cx="426" cy="348" r="6" fill="#257de0"/>
+<text x="440" y="352" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92027 (level 4)</text>
+<circle cx="726" cy="348" r="6" fill="#257de0"/>
+<text x="740" y="352" text-anchor="start" font-size="12" fill="#191919" font-weight="400">92004 (level 4)</text>
+<circle cx="30" cy="386" r="6" fill="#257de0"/>
+<text x="44" y="390" text-anchor="start" font-size="12" fill="#666666" font-weight="400">Level 4 alert</text>
+<circle cx="150" cy="386" r="6" fill="#f47230"/>
+<text x="164" y="390" text-anchor="start" font-size="12" fill="#666666" font-weight="400">Level 12 alert</text>
+<circle cx="280" cy="386" r="5" fill="#fff" stroke="#666666" stroke-width="2"/>
+<text x="294" y="390" text-anchor="start" font-size="12" fill="#666666" font-weight="400">Recorded on the endpoint, no alert</text>
+</svg>
