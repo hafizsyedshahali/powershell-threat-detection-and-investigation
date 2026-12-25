@@ -1,7 +1,7 @@
 [
   {
     "dataset": "initial",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "241966",
@@ -25,7 +25,7 @@
   },
   {
     "dataset": "initial",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "242042",
@@ -49,7 +49,7 @@
   },
   {
     "dataset": "initial",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "242119",
@@ -73,7 +73,7 @@
   },
   {
     "dataset": "initial",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "242205",
@@ -97,7 +97,7 @@
   },
   {
     "dataset": "initial",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "242278",
@@ -121,7 +121,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243218",
@@ -145,7 +145,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-PowerShell/Operational",
     "event_id": "4104",
     "record_id": "2409",
@@ -169,7 +169,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243307",
@@ -193,7 +193,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-PowerShell/Operational",
     "event_id": "4104",
     "record_id": "2426",
@@ -217,7 +217,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243390",
@@ -241,7 +241,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243467",
@@ -265,7 +265,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243542",
@@ -289,7 +289,7 @@
   },
   {
     "dataset": "validation",
-    "agent_id": "002",
+    "agent_id": "windows-agent",
     "channel": "Microsoft-Windows-Sysmon/Operational",
     "event_id": "1",
     "record_id": "243615",

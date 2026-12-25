@@ -8,7 +8,7 @@
   "inputs": [
     {
       "path": "wazuh/initial-wazuh-alerts.json",
-      "sha256": "b3c1363721f0212bfca1e4cb700a2dd90cfeac5771ae5afb137527f6a07c3a7b",
+      "sha256": "070f21b7b63bb987fb1d5c91ab60aa03ff8c09ea17fc436adf0849c9795856e8",
       "records": 5
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "path": "wazuh/live-validation-alerts.json",
-      "sha256": "ed8a7036782f1488e5d49d21d2d3cbe61028516e311116e0e61dc52e7228e418",
+      "sha256": "0e773f04947de0eef8c036e2dbe7578ba50cfce37c913b430672da383d9ddb2f",
       "records": 8
     },
     {
@@ -113,7 +113,7 @@
   "timeline": [
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "241966",
       "scenario": "S01",
       "event_time_utc": "2026-12-24T14:47:26.893Z",
@@ -128,7 +128,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242042",
       "scenario": "S02",
       "event_time_utc": "2026-12-24T14:47:30.926Z",
@@ -143,7 +143,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242119",
       "scenario": "S03",
       "event_time_utc": "2026-12-24T14:47:34.688Z",
@@ -158,7 +158,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242205",
       "scenario": "S04",
       "event_time_utc": "2026-12-24T14:47:38.604Z",
@@ -173,7 +173,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242278",
       "scenario": "S04",
       "event_time_utc": "2026-12-24T14:47:39.319Z",
@@ -188,7 +188,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243218",
       "scenario": "T01",
       "event_time_utc": "2026-12-24T15:00:42.687Z",
@@ -203,7 +203,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "2409",
       "scenario": "T01",
       "event_time_utc": "2026-12-24T15:00:43.195Z",
@@ -218,7 +218,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243307",
       "scenario": "T02",
       "event_time_utc": "2026-12-24T15:00:46.638Z",
@@ -233,7 +233,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "2426",
       "scenario": "T02",
       "event_time_utc": "2026-12-24T15:00:47.134Z",
@@ -248,7 +248,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243390",
       "scenario": "T03",
       "event_time_utc": "2026-12-24T15:00:50.508Z",
@@ -263,7 +263,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243467",
       "scenario": "T04",
       "event_time_utc": "2026-12-24T15:00:54.348Z",
@@ -278,7 +278,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243542",
       "scenario": "T05",
       "event_time_utc": "2026-12-24T15:00:58.062Z",
@@ -293,7 +293,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243615",
       "scenario": "T05",
       "event_time_utc": "2026-12-24T15:00:58.748Z",
@@ -310,14 +310,14 @@
   "encoded_commands": [
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242042",
       "status": "decoded",
       "decoded_text": "Write-Output 'SOC-P03-20261224-194726-S02'"
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243467",
       "status": "decoded",
       "decoded_text": "Write-Output 'SOC-P03-VAL-20261224-200042-T04'"
@@ -326,7 +326,7 @@
   "process_ancestry": [
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "241966",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -339,7 +339,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242042",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -352,7 +352,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242119",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -365,7 +365,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242205",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -378,7 +378,7 @@
     },
     {
       "dataset": "initial",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "242278",
       "status": "linked",
       "process": "cmd.exe",
@@ -391,7 +391,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243218",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -404,7 +404,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243307",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -417,7 +417,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243390",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -430,7 +430,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243467",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -443,7 +443,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243542",
       "status": "parent_not_observed",
       "process": "powershell.exe",
@@ -456,7 +456,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "243615",
       "status": "linked",
       "process": "cmd.exe",
@@ -471,7 +471,7 @@
   "script_block_links": [
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "2409",
       "script_block_id": "4daaea53-8700-4696-beb2-fa1b4b0aa296",
       "status": "corroborated",
@@ -480,7 +480,7 @@
     },
     {
       "dataset": "validation",
-      "agent_id": "002",
+      "agent_id": "windows-agent",
       "record_id": "2426",
       "script_block_id": "36df12e9-188c-4408-8bf1-049dda157b44",
       "status": "corroborated",

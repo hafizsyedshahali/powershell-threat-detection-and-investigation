@@ -26,6 +26,7 @@ flowchart LR
 | Endpoint and server names | `lab-win-01`, `lab-siem-01` |
 | Endpoint address | `192.0.2.10` |
 | Windows user | `labuser` |
+| Wazuh agent ID | `windows-agent` |
 | Machine part of every process GUID | `1ab00001` |
 | Logon GUID and logon ID | fixed placeholders |
 

@@ -129,9 +129,9 @@ None.
 
 | File | Records | SHA-256 |
 |---|---|---|
-| wazuh/initial-wazuh-alerts.json | 5 | b3c1363721f0212bfca1e4cb700a2dd90cfeac5771ae5afb137527f6a07c3a7b |
+| wazuh/initial-wazuh-alerts.json | 5 | 070f21b7b63bb987fb1d5c91ab60aa03ff8c09ea17fc436adf0849c9795856e8 |
 | windows/simulation-processes.csv | 5 | c810d086304bc9a65127c025a91cfdd109632e755cbd454a8aca89dae65c669f |
 | windows/simulation-scriptblocks.csv | 4 | d9d89bf7800d71f4387cbe4b2e1d0e99ffdc68dd87dd00ae1122926b6d34ea65 |
-| wazuh/live-validation-alerts.json | 8 | ed8a7036782f1488e5d49d21d2d3cbe61028516e311116e0e61dc52e7228e418 |
+| wazuh/live-validation-alerts.json | 8 | 0e773f04947de0eef8c036e2dbe7578ba50cfce37c913b430672da383d9ddb2f |
 | windows/validation-processes.csv | 6 | 27840e487d018a86e2376f0cc5820e60396d349945cb47ca52674823af60bd47 |
 | windows/validation-scriptblocks.csv | 5 | dacfbff503971ba4bed22a88426146243b1aeb9799fdc41d7b66b7681406e205 |
